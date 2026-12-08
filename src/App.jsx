@@ -1,34 +1,24 @@
-import React from 'react'
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
+
 import Hero from './sections/Hero'
 import Overview from "./sections/Overview";
-import Challenge from "./sections/Challenge";
-import Solution from "./sections/Solution";
-import Features from "./sections/Features";
 import ProjectShowcase from "./sections/projectShowcase";
-import ProjectDetails from "./sections/projectDetails";
-import ScrollProgress from './components/ScrollProgress';
-import BackToTop from './components/BackToTop'
-import CTA from './sections/CTA';
+import Vision from './sections/Vision'
+import Approach from './sections/Approach';
+import TechnologyStack from './sections/TechnologyStack';
+import ProjectImpact from './sections/ProjectImpact';
 
 const App = () => {
   return (
     <div>
-      <ScrollProgress />
-      <Navbar/>
       <main>
         <Hero/>
-        <ProjectShowcase />
-        <Overview />
-        <Challenge />
-        <Solution />
-        <Features />
-        <ProjectDetails />
-        <CTA/>
+        <ProjectShowcase/>
+        <Overview/>
+        <Vision/>
+        <Approach/>
+        <TechnologyStack/>
+        <ProjectImpact/>
       </main>
-      <Footer/>
-      <BackToTop/>
     </div>
   )
 }
